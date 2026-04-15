@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #0f53c1;
+}
+
+/* FOTO PERFIL */
+.perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #38bdf8;
+}
+
+/* SECCIONES */
+section {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* TARJETAS */
+.card {
+    background-color: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* INSTAGRAM */
+.red-social {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.fa-instagram {
+    color: #E1306C;
+    font-size: 22px;
+}
+
+/* LINK */
+a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1e293b;
+    margin-top: 20px;
+}
